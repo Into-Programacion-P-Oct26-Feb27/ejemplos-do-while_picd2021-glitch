@@ -37,7 +37,10 @@ public class Ejemplo02 {
                     ||salida.equals("")||salida.equals("y")){
                 bandera= false;
             }
-
+/*
+            Se usó un condicional con el operador or para validar si usa una 
+            opcion para salir
+            */
             
             
 

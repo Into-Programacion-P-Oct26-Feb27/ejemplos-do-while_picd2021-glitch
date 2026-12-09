@@ -33,6 +33,10 @@ public class Ejemplo02 {
 
             System.out.println("Ingrese (s) si desea salir del ciclo ");
             salida = entrada.nextLine();
+            if (salida.equals("s")||salida.equals("si")||salida.equals("yes")
+                    ||salida.equals("")||salida.equals("y")){
+                bandera= false;
+            }
 
             
             

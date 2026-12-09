@@ -35,6 +35,13 @@ public class Ejemplo05 {
         potencia = entrada.nextInt();
         // 9. resultado <-- 1
         resultado = 1;
+        
+        if(numero < potencia){
+            System.out.println("La potencia no puede ser mayor al número,"
+                    + "se asignaran valores por defecto");
+        numero=4;
+        potencia=3;
+        }
 
         int contador = 1;
 
